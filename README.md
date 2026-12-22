@@ -12,4 +12,4 @@
 - **Unit 5 (`unit-5-practical`):** Personal Portfolio Website (Hosted Live)
 
 ## Live Deployed Portfolio (Unit 5)
-🔗 **Live Website URL:** 
+🔗 **Live Website URL:** https://web-development-practicals.vercel.app/#intro
