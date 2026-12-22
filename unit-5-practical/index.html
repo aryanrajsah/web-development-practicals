@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Raj | Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#intro" class="logo">Aryan<span>Raj</span></a>
+            <nav id="navLinks" class="nav-links">
+                <a href="#intro">Introduction</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle Dark Mode">🌙</button>
+                <button id="menuBtn" class="menu-btn" type="button" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Introduction Section -->
+        <section id="intro" class="hero">
+            <div class="hero-content">
+                <img src="images/profile.svg" alt="Aryan Raj Developer Avatar" class="profile-img">
+                <div class="hero-text">
+                    <p class="badge">B.Tech CSE Student</p>
+                    <h1>Hi, I'm Aryan Raj</h1>
+                    <p class="bio">
+                        A passionate Computer Science and Engineering student at Rungta International Skills University, Bhilai.
+                        I build responsive websites using HTML, CSS, and JavaScript, and love developing projects in Python.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary-btn">View Projects</a>
+                        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>Semantic structure, forms, tables, and multimedia integration.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>Flexbox, CSS Grid, responsive media queries, and animations.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>DOM manipulation, event handling, and form validation.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Problem solving, scripting, and 2D game development.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Git &amp; GitHub</h3>
+                    <p>Version control, repository management, and live hosting.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Core CS</h3>
+                    <p>Digital logic circuits, matrix algebra, and programming fundamentals.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section alt-bg">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>2D Car Racing Game</h3>
+                    <p>An interactive arcade-style car racing game built using Python with score tracking and obstacle avoidance.</p>
+                    <span class="tech-tag">Python</span>
+                </article>
+                <article class="project-card">
+                    <h3>Student Marks Calculator</h3>
+                    <p>A dynamic JavaScript web app that validates subject marks and computes total, percentage, and grade instantly.</p>
+                    <span class="tech-tag">HTML • CSS • JS</span>
+                </article>
+                <article class="project-card">
+                    <h3>TechStore Product Showcase</h3>
+                    <p>A responsive e-commerce product grid featuring hover animations, positioned sale badges, and mobile layouts.</p>
+                    <span class="tech-tag">HTML5 • CSS Grid</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Location:</strong> Bhilai, Chhattisgarh</p>
+                    <p><strong>Email:</strong> <a href="mailto: rajsaharyan@gmail.com">rajsaharyan@gmail.com</a></p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/aryanrajsah" target="_blank" rel="noopener noreferrer">github.com/aryanrajsah</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aryan-raj-sah-72a242383" target="_blank" rel="noopener noreferrer">linkedin.com/in/aryan-raj-sah</a></p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="senderName" placeholder="Your Name" required>
+                    <input type="email" id="senderEmail" placeholder="Your Email" required>
+                    <textarea id="senderMessage" rows="4" placeholder="Write your message..." required></textarea>
+                    <button type="submit" class="btn primary-btn">Send Message</button>
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Aryan Raj | Web Development Laboratory (Unit 5 Practical)</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
