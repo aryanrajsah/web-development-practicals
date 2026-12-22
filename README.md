@@ -1,5 +1,5 @@
 # web-development-practicals
-# Web Development Laboratory Practicals (RU-100-01-00002-V2 - Set C)
+# Web Development Laboratory Practicals (RU-26-2977-B2 - Set C)
 
 **Student Name:** Aryan Raj  
 **Course:** B.Tech CSE (1st Year) — Rungta International Skills University, Bhilai  
