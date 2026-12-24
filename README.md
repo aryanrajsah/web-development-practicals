@@ -1,4 +1,3 @@
-# web-development-practicals
 # Web Development Laboratory Practicals (RU-26-2977-B2 - Set C)
 
 **Student Name:** Aryan Raj  
