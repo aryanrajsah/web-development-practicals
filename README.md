@@ -14,7 +14,7 @@ This repository contains the complete source code for all five unit-wise practic
 | **Course Code** | `RU-100-01-00002-V2` |
 | **Practical Set** | Set C (Unit 1 to Unit 5) |
 | **Student Name** | Aryan Raj |
-| **EEP no** | RU-26-02977 |
+| **ERP no** | RU-26-02977 |
 | **Faculty** | Mrunmay Ukey |
 | **Live Portfolio (Unit 5)** | [https://web-development-practicals.vercel.app](https://web-development-practicals.vercel.app) |
 
